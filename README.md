@@ -1,2 +1,1 @@
-# VEILFORGE-Nexus-Downloads
-Public installer downloads for VEILFORGE Nexus Consumer (test builds clearly labeled)
+RelayForge 0.2.0 public Android field test. No-root hotspot proxy, background service, Wi-Fi-only upstream. Device compatibility is unverified. Use the APK in this branch. Source remains in the private Foundry project.
